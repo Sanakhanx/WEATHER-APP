@@ -1,0 +1,188 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+}
+
+.main {
+    height: 100%;
+    width: 100%;
+    // background-color: aqua;
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    padding: 20px;
+    border-radius: 10px;
+    position: relative;
+
+    .card {
+        height: 100%;
+        width: 60%;
+        background-color: whitesmoke;
+        border-radius: 10px;
+        display: flex;
+        justify-content: center;
+        align-content: center;
+        padding: 5px;
+        border-radius: 10px;
+        position: relative;
+
+        h1 {
+            position: absolute;
+            top: 149px;
+            font-size: 25px;
+
+        }
+h3 {
+            position: absolute;
+            top: 208px;
+            font-size: 25px;
+            font-size: 1em;
+            // display: flex;
+            // justify-self: auto;
+
+        }
+     
+
+     }
+
+        .nav {
+            height: 40px;
+            width: 55%;
+            // background-color: blueviolet;
+            border-radius: 10px;
+            display: flex;
+            // padding: 0px;
+            gap: 20px;
+            align-items: center;
+            font-size: 15px;
+
+
+
+            .box {
+                height: 30px;
+                width: 30px;
+                background-color: rgb(36, 41, 39);
+                border-radius: 60px;
+                display: flex;
+                padding: 18px;
+                margin-right: 10px;
+            }
+
+            .s {
+                height: 30px;
+                width: 70px;
+                background-color: rgb(17, 19, 19);
+                border-radius: 13px;
+                margin-left: 15px;
+                color: azure;
+            }
+
+
+        }
+
+        .c1 {
+            height: 40px;
+            width: 240px;
+            // background-color: rgb(235, 235, 240);
+            display: flex;
+            position: absolute;
+            top: 15%;
+            bottom: 100px;
+            align-items: center;
+
+
+
+
+            .d1 {
+                height: 40px;
+                width: 40px;
+                background-color: rgb(129, 126, 126);
+                border-radius: 100px;
+
+            }
+
+            .d2 {
+                height: 40px;
+                width: 40px;
+                background-color: rgb(119, 110, 110);
+                border-radius: 100px;
+                gap: 10px;
+            }
+
+            .d3 {
+                height: 40px;
+                width: 40px;
+                background-color: rgb(131, 123, 123);
+                border-radius: 100px;
+            }
+.san{
+    border-radius: 100px;
+}
+
+
+        }
+
+        .card2 {
+            height: 300px;
+            width: 250px;
+            // background-color: rgb(250, 248, 247);
+            position: absolute;
+            top: 49%;
+            left: 1%;
+
+        }
+
+        .card3{
+    height: 300px;
+    width: 250px;
+    // background-color: rgb(194, 119, 28);
+    position: absolute;
+    top: 49%;
+    left: 34%;
+}
+
+ .card4{
+    height: 300px;
+    width: 250px;
+    // background-color: rgb(168, 128, 79);
+    position: absolute;
+    top: 49%;
+    left: 67%;
+}
+
+.bu{
+    height: 25px;
+    width: 80px;
+    background-color: rgb(14, 13, 13);
+    position: absolute;
+    top: 260px;
+    left: 290px;
+     color: antiquewhite;
+     border-radius: 20px;
+    
+}
+.bt{
+    height: 25px;
+    width: 80px;
+    background-color: rgb(7, 7, 7);
+    position: absolute;
+    top: 260px;
+    left: 430px;
+     color: antiquewhite;
+     border-radius: 20px;
+}
+.card2 ,.card3,.card4{
+    border-radius: 30px;
+}
+.g{
+    border-radius: 20px;
+}
+    }
+

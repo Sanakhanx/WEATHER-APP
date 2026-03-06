@@ -1,0 +1,149 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+.main {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-content: center;
+  padding: 20px;
+  border-radius: 10px;
+  position: relative;
+}
+.main .card {
+  height: 100%;
+  width: 60%;
+  background-color: whitesmoke;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-content: center;
+  padding: 5px;
+  border-radius: 10px;
+  position: relative;
+}
+.main .card h1 {
+  position: absolute;
+  top: 149px;
+  font-size: 25px;
+}
+.main .card h3 {
+  position: absolute;
+  top: 208px;
+  font-size: 25px;
+  font-size: 1em;
+}
+.main .nav {
+  height: 40px;
+  width: 55%;
+  border-radius: 10px;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  font-size: 15px;
+}
+.main .nav .box {
+  height: 30px;
+  width: 30px;
+  background-color: rgb(36, 41, 39);
+  border-radius: 60px;
+  display: flex;
+  padding: 18px;
+  margin-right: 10px;
+}
+.main .nav .s {
+  height: 30px;
+  width: 70px;
+  background-color: rgb(17, 19, 19);
+  border-radius: 13px;
+  margin-left: 15px;
+  color: azure;
+}
+.main .c1 {
+  height: 40px;
+  width: 240px;
+  display: flex;
+  position: absolute;
+  top: 15%;
+  bottom: 100px;
+  align-items: center;
+}
+.main .c1 .d1 {
+  height: 40px;
+  width: 40px;
+  background-color: rgb(129, 126, 126);
+  border-radius: 100px;
+}
+.main .c1 .d2 {
+  height: 40px;
+  width: 40px;
+  background-color: rgb(119, 110, 110);
+  border-radius: 100px;
+  gap: 10px;
+}
+.main .c1 .d3 {
+  height: 40px;
+  width: 40px;
+  background-color: rgb(131, 123, 123);
+  border-radius: 100px;
+}
+.main .c1 .san {
+  border-radius: 100px;
+}
+.main .card2 {
+  height: 300px;
+  width: 250px;
+  position: absolute;
+  top: 49%;
+  left: 1%;
+}
+.main .card3 {
+  height: 300px;
+  width: 250px;
+  position: absolute;
+  top: 49%;
+  left: 34%;
+}
+.main .card4 {
+  height: 300px;
+  width: 250px;
+  position: absolute;
+  top: 49%;
+  left: 67%;
+}
+.main .bu {
+  height: 25px;
+  width: 80px;
+  background-color: rgb(14, 13, 13);
+  position: absolute;
+  top: 260px;
+  left: 290px;
+  color: antiquewhite;
+  border-radius: 20px;
+}
+.main .bt {
+  height: 25px;
+  width: 80px;
+  background-color: rgb(7, 7, 7);
+  position: absolute;
+  top: 260px;
+  left: 430px;
+  color: antiquewhite;
+  border-radius: 20px;
+}
+.main .card2, .main .card3, .main .card4 {
+  border-radius: 30px;
+}
+.main .g {
+  border-radius: 20px;
+}
